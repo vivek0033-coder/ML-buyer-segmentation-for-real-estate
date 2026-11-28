@@ -1,0 +1,20 @@
+{
+  "n_clients": 2000,
+  "n_clusters": 4,
+  "silhouette_kmeans": 0.12507085608778115,
+  "silhouette_hierarchical": 0.08320886510213091,
+  "davies_bouldin": 1.9407956454630446,
+  "calinski_harabasz": 258.3977090591319,
+  "ari_kmeans_vs_hierarchical": 0.3422092023723358,
+  "best_k_by_silhouette": 3,
+  "pca_explained_variance": [
+    0.23516797583364227,
+    0.14895191556147544
+  ],
+  "segment_names": {
+    "0": "Office-Focused Buyers",
+    "1": "Premium Apartment Buyers",
+    "2": "Value Apartment Buyers",
+    "3": "Portfolio Accumulators"
+  }
+}
